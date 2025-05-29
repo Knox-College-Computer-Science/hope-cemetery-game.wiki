@@ -13,9 +13,9 @@ This node is used for moving NPCs in specific ways during dialogue
 scenes. Here are the steps you should follow in order to use this node:
 - First, add a new stationary NPC object as a child to the world scene you are
   working on. Make sure that you do not add it as a child to this node, as
-  that can create problems with y sort. Add a reference to the stationary npc
+  that can create problems with y sort. Add a reference to the stationary NPC
   that you want to animate inside the stationary_npc export variable.
-Make sure that you add an AnimatedSprite2D object as a child of the stationaryNPC
+Make sure that you add an AnimatedSprite2D object as a child of the stationary NPC
 and that this is linked to the stationary NPC through its corresponding export
 variable.
 - Next, add Path2D objects as children of this node. The NPC will follow one path
