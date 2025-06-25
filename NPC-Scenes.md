@@ -23,6 +23,6 @@ at a time as they are signaled to do so. The order that the NPC follows the path
 in is determined by the order that the Path2D children are arranged in.
 - Finally, to make the NPC follow the next path in the sequence, call 
 move_npc_to_next_path(). You can also hook this function up to specific
-Dialogic signals are added by adding signal names to the dialogic_signals_to_progress_to
+Dialogic signals by adding signal names to the dialogic_signals_to_progress_to
 list.
 - To play the appropriate walking animation for the NPC when they are moving, you'll need to provide the names of the animations in the "Animation information" section of the export variables for the object. Simply match the name of the animation in the sprite frames with the corresponding export variable.
