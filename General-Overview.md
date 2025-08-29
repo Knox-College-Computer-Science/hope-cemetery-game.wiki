@@ -1,4 +1,4 @@
 This page is meant to introduce people who have just begun working on the project to the ins and outs of the game's architecture. If you think there are some must-know items that you would like the next generation of contributors to know about before they start work, please add them here! For more detailed or lengthy descriptions, consider making a new page deticated to that topic. 
 
 # Level Setup
-As of 8/29/2025, there are just two levels in the game: the play character's dorm room and Hope Cemetery (currently called main_level.tscn). Levels are instantiated and swapped between by level_handler.tscn. In order for level transitions to work, you should set level_handler.tscn as the main scene.
+As of 8/29/2025, there are just two levels in the game: the player character's dorm room and Hope Cemetery (currently called main_level.tscn). Levels are instantiated and swapped between by level_handler.tscn. In order for level transitions to work, you should set level_handler.tscn as the main scene.
